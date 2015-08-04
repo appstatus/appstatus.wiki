@@ -2,8 +2,11 @@ Welcome to the appstatus wiki!
 
 
 ## Modules : 
-appstatus-services-inprocess
-appstatus-batch-inprocess
-[appstatus-batch-jdbc](/appstatus/appstatus/wiki/appstatus-batch-jdbc)
-appstatus-log4j
-appstatus-logback
+
+|Modules |      |
+|--------|------|
+|appstatus-services-inprocess| |
+|appstatus-batch-inprocess| |
+|[appstatus-batch-jdbc](/appstatus/appstatus/wiki/appstatus-batch-jdbc)| |
+|appstatus-log4j| |
+|appstatus-logback| |
