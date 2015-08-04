@@ -3,7 +3,7 @@ Welcome to the appstatus wiki!
 
 ## Modules : 
 
-|Modules |      |
+|Modules | Description     |
 |--------|------|
 |appstatus-services-inprocess| |
 |appstatus-batch-inprocess| |
