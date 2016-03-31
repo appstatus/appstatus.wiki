@@ -5,9 +5,9 @@ Welcome to the appstatus wiki!
 
 |Modules | Description     |
 |--------|------|
-|appstatus-services-inprocess     | Response time, usage, error rate for code/method, inside a single JVM |
+|[appstatus-services-inprocess](/appstatus/appstatus/wiki/Services-:-monitoring)     | Response time, usage, error rate for code/method, inside a single JVM |
 |appstatus-batch-inprocess        | Progress, result and error monitoring, inside a single JVM |
-|[appstatus-batch-jdbc](/appstatus/appstatus/wiki/appstatus-batch-jdbc)| Progress, result and error monitoring. Stores data in a SQL database, best for standalone batch or for sharing data between JVM instances. |
+|[appstatus-batch-jdbc](/appstatus/appstatus/wiki/Batch-:-jdbc-implementation)| Progress, result and error monitoring. Stores data in a SQL database, best for standalone batch or for sharing data between JVM instances. |
 |appstatus-log4j                  | View and update log levels (for each logger). Log4j implementation |
 |appstatus-logback                | View and update log levels (for each logger). Logback implementation |
 
