@@ -1,4 +1,7 @@
-Welcome to the appstatus wiki!
+# Welcome to the appstatus wiki!
+
+* Don't forget to also look at the maven-generated site at [http://appstatus.sourceforge.net/index.html](http://appstatus.sourceforge.net/index.html). 
+* Please contribute to this wiki ! You just need a github account.
 
 
 ## Modules : 
@@ -14,6 +17,9 @@ Welcome to the appstatus wiki!
 
 ## Check
 
+Appstatus provides built-in checks, usable in most applications : 
+
+
 |Check | Description     | Configuration |
 |------|-----------------|---------------|
 |net.sf.appstatus.core.check.impl.JvmCheck| Check memory usage | jvmCheck.limitError=95(%) jvmCheck.limitWarn=80(%)|
@@ -22,6 +28,8 @@ Welcome to the appstatus wiki!
 
 
 ## Properties 
+
+Appstatus provides built-in properties providers, usable in most applications : 
 
 |Property provider | Description     |
 |--------|------|
