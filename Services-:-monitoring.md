@@ -6,7 +6,7 @@ Service performance monitoring is modular feature of App Status. This allows to 
 
 App Status provides a default implementation, appstatus-services-inprocess, which stores data in the current JVM. This means the overhead is very small but data are not shared between JVMs if your application runs on multiple servers and are lost when the application stops.
 
-```
+```xml
 <dependency>
             <groupId>net.sf.appstatus</groupId>
             <artifactId>appstatus-services-inprocess</artifactId>
@@ -19,7 +19,7 @@ App Status provides a default implementation, appstatus-services-inprocess, whic
 
 AppStatusServiceInterceptor can provide AppStatus monitoring features without changing any code. Just define the interceptor bean and target the methods using a pointcut:
 
-```
+```xml
   <bean id="appStatusInterceptor" 
   		class="net.sf.appstatus.support.spring.AppStatusServiceInterceptor"
   		scope="singleton">
@@ -50,7 +50,7 @@ AppStatusServiceInterceptor can provide AppStatus monitoring features without ch
 
 Call appstatus before and after calls
 
-```
+```java
 IServiceMonitor monitor = AppStatusStatic.getInstance().getServiceMonitor( name, group) ;
 try {
 	monitor.beginCall();
