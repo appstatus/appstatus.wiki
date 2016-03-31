@@ -16,9 +16,9 @@ Welcome to the appstatus wiki!
 
 |Check | Description     | Configuration |
 |------|-----------------|---------------|
-|net.sf.appstatus.core.check.impl.JvmCheck| Check memory usage | |
-|net.sf.appstatus.core.check.impl.ServicesFailureCheck| Check failure ratio in services | |
-|net.sf.appstatus.core.check.impl.ServicesPerformanceCheck| Check average response time in services | |
+|net.sf.appstatus.core.check.impl.JvmCheck| Check memory usage | jvmCheck.limitError=95(%) jvmCheck.limitWarn=80(%)|
+|net.sf.appstatus.core.check.impl.ServicesFailureCheck| Check failure ratio in services |serviceFailureCheck.limitError=10(%) serviceFailureCheck.limitWarn=5(%) |
+|net.sf.appstatus.core.check.impl.ServicesPerformanceCheck| Check average response time in services | servicePerformanceCheck.limitError=3000(ms) servicePerformanceCheck.limitWarn=1000(ms) servicePerformanceCheck.delay=10(hits)|
 
 
 ## Properties 
