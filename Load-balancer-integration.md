@@ -18,3 +18,6 @@ Checks should only return FATAL when the application is unable to run.
 
 If the application is in a degraded state, checks should return a warning
 
+## Maintenance mode
+
+The status page allows an application to be  set in maintenance mode. It will return an error code even if checks are all OK. This should remove the application for any local balancing setup. 
